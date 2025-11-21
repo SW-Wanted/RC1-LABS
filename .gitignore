@@ -2,5 +2,4 @@
 */*.docx
 */*.zip
 */*.deb
-Lab1/mininet/.vagrant
-Lab2/multinode/.vagrant
+*/*/.vagrant
